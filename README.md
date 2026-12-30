@@ -1,5 +1,8 @@
 # Stock Manager
 
+> [!WARNING]
+> **Deprecated / archived.** This was a portfolio project simulating buying and selling stocks. It is no longer maintained or deployed, and the repository is archived (read-only). Dependencies were modernised (Create React App -> Vite + React 19) in December 2026 to clear Dependabot alerts before archiving.
+
 Simple React application to simulate buying/selling stocks alongside viewing stock details.
 
 ## Getting started
