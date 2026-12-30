@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import Card from './Card';
-import { PlusCircleIcon, MinusCircleIcon, CheckCircleIcon } from '@heroicons/react/solid';
+import { PlusCircleIcon, MinusCircleIcon, CheckCircleIcon } from '@heroicons/react/24/solid';
 import { useHoldings } from '../context/HoldingsContext';
 
 const ShareTransaction = ({ tickerSymbol, price, cashBalance, onDeposit, onWithdraw, onDepositEquity, onWithdrawEquity, equity }) => {

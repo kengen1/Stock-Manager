@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import Card from './Card';
-import { PlusCircleIcon, MinusCircleIcon } from '@heroicons/react/solid';
+import { PlusCircleIcon, MinusCircleIcon } from '@heroicons/react/24/solid';
 
 const ManageFunds = ({ cashBalance, onDeposit, onWithdrawal }) => {
   const [transactionAmount, setTransactionAmount] = useState('');

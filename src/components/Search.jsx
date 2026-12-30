@@ -1,4 +1,4 @@
-import { XIcon, SearchIcon } from "@heroicons/react/solid";
+import { XMarkIcon, MagnifyingGlassIcon } from "@heroicons/react/24/solid";
 import React, { useState } from "react";
 import SearchResults from "./SearchResults";
 import { searchSymbol } from "../api/stock-api";
@@ -44,14 +44,14 @@ const Search = () => {
       />
       {input && (
         <button onClick={clear} className="m-1">
-          <XIcon className="h-4 w-4 fill-gray-500" />
+          <XMarkIcon className="h-4 w-4 fill-gray-500" />
         </button>
       )}
       <button
         onClick={updateBestMatches}
         className="h-8 w-8 bg-indigo-600 rounded-md flex justify-center items-center m-1 p-2"
       >
-        <SearchIcon className="h-4 w-4 fill-gray-100" />
+        <MagnifyingGlassIcon className="h-4 w-4 fill-gray-100" />
       </button>
       {input && bestMatches.length > 0 ? (
         <SearchResults results={bestMatches} />
